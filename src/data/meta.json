@@ -1,0 +1,29 @@
+{
+ "generatedAt": "2026-12-16T07:15:47+00:00",
+ "accessDate": "2026-12-16",
+ "sources": [
+  {
+   "name": "Lichess chess-openings (CC0)",
+   "url": "https://github.com/lichess-org/chess-openings",
+   "use": "Opening names, ECO codes and move sequences; basis for opening theory notes and repertoire validation."
+  },
+  {
+   "name": "Wikibooks & Wikipedia (CC BY-SA 4.0)",
+   "url": "SOURCES.md",
+   "use": "Crawled opening, middlegame, tactics and endgame knowledge base; source of study-guide concepts."
+  },
+  {
+   "name": "Lichess chess-puzzles via Hugging Face (CC0)",
+   "url": "https://huggingface.co/datasets/Lichess/chess-puzzles",
+   "use": "336 sampled, validated puzzles rated 500–1900 for adaptive tactics training."
+  }
+ ],
+ "counts": {
+  "courses": 4,
+  "lines": 39,
+  "puzzles": 336,
+  "lessons": 16,
+  "diagnostic": 10
+ },
+ "coachNote": "Repertoire lines and explanations are curated for a 600 → 1600 improver. The trainer estimate is a practice metric, not an official chess.com rating."
+}

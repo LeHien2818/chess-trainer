@@ -1,0 +1,1206 @@
+{
+ "lessons": [
+  {
+   "id": "habits-blunder-check",
+   "title": "The 5-second blunder check",
+   "category": "Habits",
+   "level": "600–900",
+   "minutes": 6,
+   "icon": "🛡️",
+   "skills": [
+    "blunder",
+    "calculation"
+   ],
+   "summary": "A repeatable pre-move routine that prevents most beginner losses: opponent threats first, then your move, then the final safety check.",
+   "basedOn": "Middlegame: overview and calculation chapters",
+   "keyIdeas": [
+    {
+     "title": "Scan CCT before your own plan",
+     "text": "Before you calculate what you want to do, look at the opponent's Checks, Captures and Threats. This takes five seconds and prevents most 600-level disasters. If your opponent has a check or capture that wins material, nothing else matters until you deal with it."
+    },
+    {
+     "title": "Ask what changed after the last move",
+     "text": "Every opponent move changes something: a piece may become undefended, a line may open toward your king, or a new threat may appear. Name the opponent's threat before choosing your move."
+    },
+    {
+     "title": "Check your intended move for safety",
+     "text": "Before you play it, ask: does it leave any piece undefended? Does it open a line to my king? Does it allow a fork, pin or back-rank mate? If the answer is yes, stop and look for a better move."
+    },
+    {
+     "title": "When winning, simplify safely",
+     "text": "A material advantage is easiest to convert with fewer pieces on the board. Trade pieces (not pawns) when it is safe, keep your king protected, and avoid unnecessary complications that give the opponent counterplay."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Your opponent has just moved their queen near your king. What should you check first?",
+     "options": [
+      "Whether you can win a pawn on the other wing",
+      "Their threats: checks, captures and mate threats",
+      "Whether you can offer a queen trade",
+      "Whether you can push a rook pawn"
+     ],
+     "answer": 1,
+     "explanation": "Always check the opponent's forcing threats first. A queen near your king may threaten mate, a fork or a winning capture; ignoring it to grab a pawn is how games are lost."
+    },
+    {
+     "question": "You have found a good move. What is the best next step?",
+     "options": [
+      "Play it immediately before you change your mind",
+      "Look for an even better move and check the opponent's forcing replies",
+      "Assume the opponent will not notice your threat",
+      "Start calculating ten moves ahead"
+     ],
+     "answer": 1,
+     "explanation": "When you see a good move, look for a better one. Compare candidates and check checks, captures and threats for the opponent before committing."
+    },
+    {
+     "question": "Which of these is a blunder-check question?",
+     "options": [
+      "Can I trade queens?",
+      "Does my intended move leave any piece undefended or open a line to my king?",
+      "Is my opening still in theory?",
+      "Can I play quickly to save time?"
+     ],
+     "answer": 1,
+     "explanation": "The final safety check is about your own vulnerabilities: loose pieces, open lines to your king, and the opponent's forcing replies."
+    }
+   ]
+  },
+  {
+   "id": "tactics-forks",
+   "title": "Forks: one piece, two targets",
+   "category": "Tactics",
+   "level": "600–900",
+   "minutes": 8,
+   "icon": "🍴",
+   "skills": [
+    "tactics",
+    "calculation"
+   ],
+   "summary": "How to spot knight forks, royal forks and forks with check — and how to stop them happening to you.",
+   "basedOn": "Middlegame tactics: forks, pins and skewers",
+   "keyIdeas": [
+    {
+     "title": "A fork attacks two things at once",
+     "text": "A fork (or double attack) happens when one piece attacks two or more enemy units. The opponent can save only one. Knights are the classic forking piece because their attacks cannot be blocked."
+    },
+    {
+     "title": "Forks with check are the strongest",
+     "text": "If one of the forked targets is the king, the opponent must answer the check first. A knight that forks king and queen (a royal fork) or king, queen and rook (a family fork) wins decisive material."
+    },
+    {
+     "title": "Create forks by looking at checks and knight jumps",
+     "text": "Before moving a knight, ask what two enemy pieces it would attack from each candidate square. Look for checks that also hit a loose piece, and pawn forks of two pieces. Loose pieces are fork targets waiting to happen."
+    },
+    {
+     "title": "Prevent forks",
+     "text": "Keep your king and queen apart, avoid leaving pieces undefended, and whenever your king is checked by a knight, check whether that knight also attacks your queen or a rook before you reply."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Which piece is usually best for a fork because its attacks cannot be blocked?",
+     "options": [
+      "Rook",
+      "Bishop",
+      "Knight",
+      "Queen"
+     ],
+     "answer": 2,
+     "explanation": "A knight jumps over pieces, so its attacks cannot be blocked. Knights are especially deadly forkers against kings, queens and rooks."
+    },
+    {
+     "question": "What is a royal fork?",
+     "options": [
+      "A rook attacking the king and a rook",
+      "A piece attacking the king and queen at the same time",
+      "Two rooks doubled on a file",
+      "A pawn attacking two pieces"
+     ],
+     "answer": 1,
+     "explanation": "A royal fork attacks the king and queen simultaneously. Because the check must be answered, the queen falls next move."
+    },
+    {
+     "question": "Why is a fork with check so strong?",
+     "options": [
+      "It automatically wins a rook",
+      "The opponent must answer the check first, so you can win the other attacked piece next move",
+      "It is impossible to defend against any check",
+      "It forces the opponent to resign"
+     ],
+     "answer": 1,
+     "explanation": "The check forces a reply; the forking piece then gets a second move to capture the other target."
+    }
+   ]
+  },
+  {
+   "id": "tactics-pins-skewers",
+   "title": "Pins and skewers",
+   "category": "Tactics",
+   "level": "900–1200",
+   "minutes": 9,
+   "icon": "📌",
+   "skills": [
+    "tactics",
+    "calculation"
+   ],
+   "summary": "How pins paralyse pieces, how to exploit a pinned defender, and how skewers reverse the idea to win the piece behind.",
+   "basedOn": "Middlegame tactics: forks, pins and skewers",
+   "keyIdeas": [
+    {
+     "title": "A pin freezes a piece to a line",
+     "text": "A pin happens when a piece is attacked along a line and cannot move without exposing a more valuable piece behind it. In an absolute pin the king stands behind the piece, so the pinned piece may not legally move. In a relative pin the queen or a rook stands behind it, so moving is legal but costly."
+    },
+    {
+     "title": "A pinned piece is a bad defender",
+     "text": "Because a pinned piece may be unable to move, it cannot be relied on to defend other pieces. Pile more attackers on the pinned piece, or attack something else while the pinned piece sits helplessly as a phantom defender."
+    },
+    {
+     "title": "Break pins before they hurt",
+     "text": "You can break a pin by interposing a piece, moving the king off the line, exchanging the pinning piece, or counterattacking with tempo. Always ask whether the pin is absolute or relative before relying on the pinned piece."
+    },
+    {
+     "title": "A skewer is a pin in reverse",
+     "text": "In a skewer a valuable piece is attacked and must move, exposing a less valuable piece behind it. Skewers are common along open files, ranks and diagonals with queens, rooks and bishops — especially when check forces the king to step off the line."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "What is an absolute pin?",
+     "options": [
+      "A pinned piece cannot legally move because its king stands behind it",
+      "A pin that wins a pawn immediately",
+      "A piece pinned to a rook that may still move freely",
+      "A fork by a bishop"
+     ],
+     "answer": 0,
+     "explanation": "In an absolute pin the king is behind the pinned piece, so moving the pinned piece would expose the king to check and is illegal."
+    },
+    {
+     "question": "Your knight on f3 is pinned to your queen by a bishop on g4. How should you think about the knight's defensive duties?",
+     "options": [
+      "It defends every square as normal because only the king matters",
+      "It cannot be relied on to defend other pieces, because moving it would expose your queen",
+      "It can move freely as long as it stays on f3",
+      "Pins only matter in the endgame"
+     ],
+     "answer": 1,
+     "explanation": "A relatively pinned piece is a poor defender: if it moves, the queen behind it is exposed. Do not count on it to guard other pieces."
+    },
+    {
+     "question": "Which description matches a skewer?",
+     "options": [
+      "Two pieces attack the same square",
+      "A valuable piece is attacked and must move, exposing a less valuable piece behind it",
+      "A knight attacks two pieces at once",
+      "A piece is trapped behind its own pawns"
+     ],
+     "answer": 1,
+     "explanation": "A skewer attacks a valuable piece along a line; when it moves out of the way, the piece behind it is captured."
+    }
+   ]
+  },
+  {
+   "id": "tactics-discovered-double-check",
+   "title": "Discovered attacks and double check",
+   "category": "Tactics",
+   "level": "900–1200",
+   "minutes": 8,
+   "icon": "⚡",
+   "skills": [
+    "tactics",
+    "calculation"
+   ],
+   "summary": "Move one piece and unleash another: discovered checks, batteries, and why double check is the most forcing move in chess.",
+   "basedOn": "Middlegame tactics: discovered attacks and double check",
+   "keyIdeas": [
+    {
+     "title": "Moving a piece can reveal an attack behind it",
+     "text": "A discovered attack happens when moving one piece unveils an attack from another piece along a line. The moving piece can create its own threat at the same time, so the opponent faces two problems at once."
+    },
+    {
+     "title": "Discovered check gives you a free move",
+     "text": "When the revealed attack is check, the opponent must answer the check immediately. The piece that moved effectively gets a free move to capture something, fork two pieces, or escape danger."
+    },
+    {
+     "title": "Double check forces the king to move",
+     "text": "In a double check both the moving piece and the revealed piece give check. The only defence is normally to move the king, because you cannot block or capture both checking pieces at once. Double check is often the prelude to mate."
+    },
+    {
+     "title": "Batteries are loaded discovered attacks",
+     "text": "A battery is two or more pieces lined up on the same file, rank or diagonal — for example a queen behind a bishop, or rooks doubled on a file. Whenever the front piece moves with tempo, a discovered attack may appear."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "In a double check, what must the defender usually do?",
+     "options": [
+      "Block both checks with one piece",
+      "Move the king",
+      "Capture the checking piece with any piece",
+      "Play a zwischenzug"
+     ],
+     "answer": 1,
+     "explanation": "Double check cannot normally be blocked or captured away because two different pieces are giving check. The king must move."
+    },
+    {
+     "question": "What is a discovered check?",
+     "options": [
+      "A check delivered by a knight that was hiding behind a pawn",
+      "Moving one piece reveals a check from another piece behind it",
+      "A check that is also a fork",
+      "Checking with a piece that has just been promoted"
+     ],
+     "answer": 1,
+     "explanation": "The moving piece steps out of the way and uncovers the checking piece behind it; the moving piece itself can go on to do something else."
+    },
+    {
+     "question": "Why are batteries (for example a bishop in front of a queen on the same diagonal) useful?",
+     "options": [
+      "They make it illegal for the opponent to castle",
+      "Moving the front piece can unleash a discovered attack from the piece behind it",
+      "They automatically win a rook",
+      "They only help in pawn endings"
+     ],
+     "answer": 1,
+     "explanation": "A battery concentrates two long-range pieces on one line; when the front piece moves with a threat, the rear piece attacks through the vacated square."
+    }
+   ]
+  },
+  {
+   "id": "tactics-back-rank",
+   "title": "Back-rank mate and giving luft",
+   "category": "Tactics",
+   "level": "600–900",
+   "minutes": 7,
+   "icon": "🏰",
+   "skills": [
+    "tactics",
+    "blunder"
+   ],
+   "summary": "The most common beginner mate: a king trapped behind its own pawns, and the simple escape-square habit that prevents it.",
+   "basedOn": "Middlegame tactics: mating patterns and back-rank checkmate",
+   "keyIdeas": [
+    {
+     "title": "The back-rank trap",
+     "text": "A king that has castled and still has all three pawns in front of it can be trapped on its back rank. If an enemy rook or queen reaches the eighth rank with check and the king has no escape square, it is mate — the king's own pawns block its escape."
+    },
+    {
+     "title": "Give your king luft",
+     "text": "Luft is an escape square. Moving one pawn in front of your castled king (for example h3 or g3, or ...h6/...g6) creates a flight square and prevents back-rank mates. Do it when you have a spare move and it does not weaken your king badly."
+    },
+    {
+     "title": "Attack the back rank by removing defenders",
+     "text": "To deliver back-rank mate, first deflect or eliminate the pieces guarding the eighth rank. A rook or queen trading itself for the defender's rook can be worth it if mate follows. Doubling rooks on an open file is a standard way to break through."
+    },
+    {
+     "title": "The back rank matters in the endgame too",
+     "text": "When queens come off and rooks remain, both kings can become vulnerable to checks and mates on the back rank. Before trading rooks, check whether the resulting position leaves your king trapped."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "What is the simplest way to prevent a back-rank mate when you have a spare move?",
+     "options": [
+      "Move your king to the centre",
+      "Give your king an escape square (luft) by moving one of the pawns in front of it",
+      "Trade your queen",
+      "Push all three pawns two squares"
+     ],
+     "answer": 1,
+     "explanation": "A single pawn move such as h3 or g3 creates an escape square for the castled king and removes the back-rank mating pattern."
+    },
+    {
+     "question": "How can you exploit an opponent's back-rank weakness?",
+     "options": [
+      "Trade queens immediately",
+      "Invade with a rook or queen, deflect the defenders of the back rank and deliver mate or win material",
+      "Push your rook pawns",
+      "Only attack in the endgame"
+     ],
+     "answer": 1,
+     "explanation": "Back-rank tactics aim to deflect or capture the defenders (often rooks) and then invade the back rank with check while the king's own pawns block its escape."
+    },
+    {
+     "question": "You are winning and your king is on g1 with pawns f2, g2, h2 and a rook on f1; the opponent has a rook on e8. What should you check before trading rooks?",
+     "options": [
+      "Whether ...Re1+ could be a back-rank mate once defenders are gone",
+      "Whether your king can capture the rook on e8",
+      "Whether your h-pawn can promote immediately",
+      "Nothing — the position is automatically safe"
+     ],
+     "answer": 0,
+     "explanation": "With pawns f2/g2/h2 and no luft, the back rank is vulnerable. Creating luft or keeping a defender on the first rank prevents ...Re1# motifs."
+    }
+   ]
+  },
+  {
+   "id": "calc-candidate-moves",
+   "title": "Candidate moves and forcing-move order",
+   "category": "Calculation",
+   "level": "900–1200",
+   "minutes": 9,
+   "icon": "🧮",
+   "skills": [
+    "calculation",
+    "tactics"
+   ],
+   "summary": "A practical calculation routine: generate two or three candidates, calculate forcing moves first, and know when to stop.",
+   "basedOn": "Middlegame tactics: calculation, candidate moves and avoiding blunders",
+   "keyIdeas": [
+    {
+     "title": "Generate before you calculate",
+     "text": "Do not fall in love with the first move you see. List two or three plausible candidate moves — starting with forcing moves (checks, captures, threats and promotions) — then calculate each one."
+    },
+    {
+     "title": "Calculate forcing moves first",
+     "text": "Checks, captures and threats limit the opponent's replies and shorten the calculation tree. When a forcing line ends, evaluate the resulting position with the usual checklist: material, king safety, pawn structure, piece activity, initiative."
+    },
+    {
+     "title": "Know when to stop",
+     "text": "You do not need to see everything. Stop calculating a line when the position becomes quiet, clearly better, clearly worse, or simplified into something you can evaluate. Then compare candidates and choose."
+    },
+    {
+     "title": "Check the opponent's best defence",
+     "text": "For every line you calculate, ask for the opponent's best reply, especially an in-between check, a capture, an interposition or a counter-sacrifice. A line that works only if the opponent cooperates is not a line."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Which moves should generally be calculated first?",
+     "options": [
+      "Quiet pawn moves on the wing",
+      "Checks, captures and threats",
+      "Rook lifts to the third rank",
+      "Moves that take the longest to explain"
+     ],
+     "answer": 1,
+     "explanation": "Forcing moves narrow the opponent's options and shorten the calculation tree, so they are examined first in tactical positions."
+    },
+    {
+     "question": "You see a forcing line that wins a pawn but exposes your king. What should you do?",
+     "options": [
+      "Play it immediately — a pawn is a pawn",
+      "Compare it with a safer candidate and evaluate the resulting positions rather than assuming the pawn win is best",
+      "Assume your opponent will not attack",
+      "Offer a draw"
+     ],
+     "answer": 1,
+     "explanation": "Material is only one factor. A pawn win that leaves your king fatally exposed may be worse than a quiet improving move; compare candidates by evaluating the resulting positions."
+    },
+    {
+     "question": "When may you reasonably stop calculating?",
+     "options": [
+      "Only after seeing checkmate",
+      "When the line reaches a quiet position that is clearly better, clearly worse, or simple enough to evaluate",
+      "After one move",
+      "When you are running low on time in every position"
+     ],
+     "answer": 1,
+     "explanation": "Calculation serves evaluation. Once a line reaches a stable position whose assessment is clear, further moves add little; compare it with your other candidates."
+    }
+   ]
+  },
+  {
+   "id": "mg-good-bad-bishop",
+   "title": "Good bishops, bad bishops and the bishop pair",
+   "category": "Middlegame",
+   "level": "900–1200",
+   "minutes": 8,
+   "icon": "♝",
+   "skills": [
+    "middlegame",
+    "openings"
+   ],
+   "summary": "Why one bishop can be worth more than another, when the bishop pair matters, and how bishop and knight match up.",
+   "basedOn": "Middlegame strategy: minor pieces",
+   "keyIdeas": [
+    {
+     "title": "A bad bishop is blocked by its own pawns",
+     "text": "A bishop is bad when its own pawns sit on squares of the bishop's colour and block its diagonals. A good bishop operates outside its pawn chain on open diagonals. The label depends on the pawn structure, not on the bishop itself."
+    },
+    {
+     "title": "The bishop pair likes open positions",
+     "text": "Two bishops together are usually slightly stronger than a bishop and knight or two knights, especially in open positions and in the endgame with pawns on both wings. Together they control both colour complexes."
+    },
+    {
+     "title": "Bishops versus knights",
+     "text": "Bishops prefer open positions, long diagonals and targets on both wings. Knights prefer closed positions, fixed pawn structures and strong outposts; a knight needs a good square, while a bishop can be useful from a distance."
+    },
+    {
+     "title": "Trade bad bishops, keep good ones",
+     "text": "A common plan is to trade a bad bishop for a useful enemy piece. Conversely, if you have the bishop pair, avoid giving up one bishop for a knight without a concrete reason — especially in open positions."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "What is a bad bishop?",
+     "options": [
+      "A bishop that has never moved from its starting square",
+      "A bishop whose own pawns block it on squares of the bishop's colour",
+      "A bishop that is attacked by a knight",
+      "Any bishop that is traded early"
+     ],
+     "answer": 1,
+     "explanation": "Bishops are colour-bound. When your own pawns occupy squares of the same colour, they block the bishop's diagonals and make it passive."
+    },
+    {
+     "question": "Which kind of position favours bishops over knights?",
+     "options": [
+      "A closed position with locked pawn chains",
+      "An open position with pawns on both wings and long diagonals",
+      "A position where every pawn is on the same colour",
+      "Positions with only kings and pawns"
+     ],
+     "answer": 1,
+     "explanation": "Bishops are long-range pieces. Open positions give them long diagonals; with pawns on both wings they can attack targets on both sides of the board."
+    },
+    {
+     "question": "You have a bad light-squared bishop blocked by your own pawns on e6 and d5. What is a good plan?",
+     "options": [
+      "Trade it for a useful enemy piece or rearrange your pawns to open a diagonal for it",
+      "Never move it and hope the game ends",
+      "Trade your good bishop instead",
+      "Put all your pawns on light squares too"
+     ],
+     "answer": 0,
+     "explanation": "A bad bishop can be improved by trading it, by moving it outside the pawn chain, or by changing the pawn structure so its diagonals open. Ignoring it leaves you effectively a piece down."
+    }
+   ]
+  },
+  {
+   "id": "mg-outposts-weak-squares",
+   "title": "Outposts, holes and weak squares",
+   "category": "Middlegame",
+   "level": "900–1200",
+   "minutes": 8,
+   "icon": "🕳️",
+   "skills": [
+    "middlegame",
+    "openings"
+   ],
+   "summary": "Why a single square can decide a game, how knights take up permanent residence on outposts, and how to evict them.",
+   "basedOn": "Middlegame strategy: weak and strong squares, outposts",
+   "keyIdeas": [
+    {
+     "title": "Weak squares cannot be defended by pawns",
+     "text": "A weak square (a hole) is a square that no pawn can defend any more, usually because the pawn that guarded it moved or was exchanged. A piece that occupies such a square cannot be chased away by pawns; it must be attacked by pieces, which costs time."
+    },
+    {
+     "title": "An outpost is a knight's dream home",
+     "text": "An outpost is a strong square on the opponent's half of the board, protected by your own pawn. A knight there cannot be kicked by enemy pawns and can dominate a large area. The classic example is a knight on d6 or e6 in the opponent's camp."
+    },
+    {
+     "title": "Weak colour complexes",
+     "text": "Squares of one colour often become weak together — for example the dark squares around a fianchettoed king after the pawns in front of it advance. Enemy pieces and a bishop of that colour can invade these squares and threaten mate."
+    },
+    {
+     "title": "How to fight an outpost",
+     "text": "Attack the outpost with pieces, exchange the occupying piece, prevent your opponent from supporting it, or avoid creating the hole in the first place. A weak square only matters if the opponent can occupy it safely."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "What makes a square a hole (weak square)?",
+     "options": [
+      "It is occupied by a pawn",
+      "It can no longer be defended by any pawn",
+      "It is on the edge of the board",
+      "It is controlled by a knight"
+     ],
+     "answer": 1,
+     "explanation": "A hole is a square that has lost its pawn protection. Enemy pieces can occupy it without fearing a pawn attack."
+    },
+    {
+     "question": "What is an outpost?",
+     "options": [
+      "A pawn on the seventh rank",
+      "A strong square on the opponent's half of the board, ideally protected by a pawn, where a knight can sit safely",
+      "A rook on an open file",
+      "An undefended piece in the centre"
+     ],
+     "answer": 1,
+     "explanation": "An outpost is a secure advanced square, usually for a knight, protected by a pawn and out of reach of enemy pawns."
+    },
+    {
+     "question": "Your opponent has planted a knight on d6 in a strong outpost. What is a sensible way to fight it?",
+     "options": [
+      "Ignore it forever",
+      "Attack or exchange the knight, remove the pawn that protects the outpost, or prevent the outpost from being established in the first place",
+      "Push only rook pawns",
+      "Trade your queen for a pawn"
+     ],
+     "answer": 1,
+     "explanation": "To remove an outpost piece, attack it with pieces or a pawn break, exchange it, or eliminate its pawn support. Good defence starts with avoiding holes."
+    }
+   ]
+  },
+  {
+   "id": "mg-iqp-hanging-pawns",
+   "title": "IQP and hanging pawns",
+   "category": "Middlegame",
+   "level": "1200–1600",
+   "minutes": 10,
+   "icon": "♟️",
+   "skills": [
+    "middlegame"
+   ],
+   "summary": "Two classic central pawn structures: the isolated queen's pawn (space and activity versus blockade) and hanging pawns (advance together or be picked off).",
+   "basedOn": "Middlegame strategy: pawn structures, isolated and hanging pawns",
+   "keyIdeas": [
+    {
+     "title": "The isolated queen's pawn (IQP)",
+     "text": "An IQP is a central pawn (usually d4) with no friendly pawns on adjacent files. The owner gets space, open lines and active pieces; the drawback is that the pawn cannot be defended by another pawn and becomes a target, especially in the endgame."
+    },
+    {
+     "title": "Plans for the IQP owner",
+     "text": "If you own the IQP, play actively: use the open files and diagonals, put pieces on active squares, avoid unnecessary exchanges, and seek kingside attacking chances or a central breakthrough before the opponent can blockade and trade pieces."
+    },
+    {
+     "title": "Plans against the IQP",
+     "text": "If your opponent owns the IQP, blockade the pawn (a knight on the square in front of it is ideal), trade pieces — especially minor pieces — and aim for an endgame where the isolated pawn is a lasting weakness. Then attack it with rooks and queen."
+    },
+    {
+     "title": "Hanging pawns",
+     "text": "Hanging pawns are two connected pawns on adjacent central files (for example c5 and d5) with no friendly pawns on the neighbouring b- and e-files. They can be strong if they advance together; if one is blockaded or forced to advance alone, the other becomes weak."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "You own an isolated queen's pawn in the middlegame. What plan fits best?",
+     "options": [
+      "Trade every piece as fast as possible and head for an endgame",
+      "Use your active pieces, space and attacking chances before the endgame; avoid unnecessary piece trades",
+      "Push the pawn as far as possible immediately",
+      "Give up the pawn for nothing"
+     ],
+     "answer": 1,
+     "explanation": "The IQP grants dynamic compensation — space, open lines, active pieces. Trading pieces helps the defender, who wants to reach an endgame and attack the weak pawn."
+    },
+    {
+     "question": "Your opponent has an isolated queen's pawn. Which piece is the classic blockader to place in front of it?",
+     "options": [
+      "Knight",
+      "Rook",
+      "Queen",
+      "Pawn"
+     ],
+     "answer": 0,
+     "explanation": "A knight on the square directly in front of the pawn blockades it effectively and is hard to dislodge. Blockading stops the pawn from advancing and turns it into a target."
+    },
+    {
+     "question": "What is the main danger of hanging pawns (for example pawns on c5 and d5)?",
+     "options": [
+      "They cannot move at all",
+      "If one advances carelessly or is blockaded, it can become isolated and weak, and the other falls under attack",
+      "They automatically promote",
+      "They prevent castling"
+     ],
+     "answer": 1,
+     "explanation": "Hanging pawns are strong when they advance together. If one is forced forward alone or blockaded, the other loses protection and can be attacked; the defender seeks to blockade and pile up on them."
+    }
+   ]
+  },
+  {
+   "id": "mg-minority-attack",
+   "title": "The minority attack and the Carlsbad structure",
+   "category": "Middlegame",
+   "level": "1200–1600",
+   "minutes": 10,
+   "icon": "⚔️",
+   "skills": [
+    "middlegame",
+    "openings"
+   ],
+   "summary": "The most instructive pawn-plan in chess: how White's two queenside pawns attack Black's three-pawn queenside majority in the Exchange Queen's Gambit.",
+   "basedOn": "Middlegame strategy: pawn majorities and the minority attack; openings: Queen's Gambit Exchange",
+   "keyIdeas": [
+    {
+     "title": "The Carlsbad structure",
+     "text": "The Carlsbad structure comes from the Exchange Queen's Gambit: White has pawns on c2 and d4 and Black has pawns on c7 and d5? After 4.cxd5 exd5, White's c-pawn is gone, so White has only the a- and b-pawns on the queenside. Black has a-, b- and c-pawns there — a 3-versus-2 queenside majority. The side with fewer pawns there (White) can use a minority attack."
+    },
+    {
+     "title": "The minority attack plan",
+     "text": "White puts a rook on b1 behind the b-pawn, advances b2–b4–b5, and then plays bxc6 once Black has played ...c6. The aim is to fix a weak pawn on c6 that can be attacked by heavy pieces. If Black instead plays ...cxb5 or recaptures on c6 with a piece, those concessions also tend to favour White."
+    },
+    {
+     "title": "Piece placement for White",
+     "text": "Rooks belong on b1 and c1 (or the queen on c2/b3), minors are developed actively, and the king is castled safely. White should not rush the pawn advance before all pieces are ready: a premature b4–b5 can leave weaknesses if Black opens the centre or attacks on the kingside."
+    },
+    {
+     "title": "Black's counterplay",
+     "text": "Black should not wait passively. Typical resources are central or kingside counterplay (for example ...Ne4, ...f5 or an open c-file after ...cxb5? no cxb5 is a concession) and piece pressure against White's king or d4-pawn. The race is between White's queenside play and Black's activity elsewhere."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "In the Carlsbad structure, what is White's classic minority-attack sequence?",
+     "options": [
+      "Rb1, b4–b5, then bxc6 to fix a weakness on c6",
+      "f4–f5–f6 to attack the kingside",
+      "Qh5 and Bxh7+",
+      "Trade all the pawns and play for stalemate"
+     ],
+     "answer": 0,
+     "explanation": "White's queenside minority (the a- and b-pawns against Black's a-, b- and c-pawns) advances with b4–b5 and bxc6, creating a target on c6 that can be attacked with heavy pieces."
+    },
+    {
+     "question": "Which piece placement best supports White's minority attack?",
+     "options": [
+      "Rooks on h1 and g1",
+      "A rook on b1 behind the b-pawn, with rooks/queen ready to pressure the c-file",
+      "Queen in the corner h4",
+      "Knights on the rim"
+     ],
+     "answer": 1,
+     "explanation": "The b-pawn needs a rook behind it on the b-file, and the c6 weakness is attacked along the c-file or by the queen on c2/b3. Pieces come first, then the pawn advance."
+    },
+    {
+     "question": "What is Black's best practical approach against a slow minority attack?",
+     "options": [
+      "Wait passively and defend every pawn",
+      "Create counterplay in the centre or on the kingside while preparing ...c6 and piece activity",
+      "Trade all the queenside pawns immediately",
+      "Castle into the attack"
+     ],
+     "answer": 1,
+     "explanation": "The defender should not sit still. Active counterplay in the centre or on the kingside — and well-timed ...c6/...cxb5 or piece pressure — prevents White from executing the minority attack unchallenged."
+    }
+   ]
+  },
+  {
+   "id": "mg-prophylaxis-worst-piece",
+   "title": "Prophylaxis and improving your worst piece",
+   "category": "Middlegame",
+   "level": "1200–1600",
+   "minutes": 9,
+   "icon": "🔍",
+   "skills": [
+    "middlegame",
+    "blunder"
+   ],
+   "summary": "Two habits that separate 1200 from 1600 players: ask what your opponent wants, and improve your least active piece.",
+   "basedOn": "Middlegame strategy: imbalances, initiative and prophylaxis",
+   "keyIdeas": [
+    {
+     "title": "Prophylaxis: stop the plan first",
+     "text": "Prophylaxis is preventive play. Before carrying out your own idea, ask what your opponent wants to do and take a move to prevent it — controlling their freeing pawn break, overprotecting a key square, or stopping their counterplay before starting your attack."
+    },
+    {
+     "title": "Improve your worst-placed piece",
+     "text": "When there is no immediate tactic, look at all your pieces and ask which one is doing the least. A quiet move that reroutes a passive knight or bishop or activates a rook usually improves your position more than a random pawn push."
+    },
+    {
+     "title": "Two weaknesses",
+     "text": "A defender can often hold one weakness forever. Create a second weakness on another wing or front, then use your superior mobility to switch attacks between them so the defence is stretched too thin."
+    },
+    {
+     "title": "Avoid unnecessary pawn moves",
+     "text": "Every pawn move weakens some square permanently. Do not push pawns just to make a move; move a piece instead, keep reserve tempi, and give your pieces good squares before committing the pawn structure."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "What is prophylaxis?",
+     "options": [
+      "Attacking the king at all costs",
+      "Preventive play that stops the opponent's plan before carrying out your own",
+      "Trading queens whenever possible",
+      "Recapturing with a pawn"
+     ],
+     "answer": 1,
+     "explanation": "Prophylaxis means anticipating the opponent's plan and preventing it — often by a small, quiet move that is easy to overlook."
+    },
+    {
+     "question": "You have no immediate tactics. What is a reliable practical question?",
+     "options": [
+      "Which of my pieces is worst placed and how can I improve it?",
+      "How can I sacrifice my queen?",
+      "Can I push every pawn one square?",
+      "How do I make my king walk to the centre in the middlegame?"
+     ],
+     "answer": 0,
+     "explanation": "Improving the worst-placed piece is a classic method for finding a plan. Rerouting a passive piece strengthens the whole army without creating weaknesses."
+    },
+    {
+     "question": "How do you typically beat a defender who is holding one weakness?",
+     "options": [
+      "Attack the same weakness harder with the same pieces",
+      "Create a second weakness on another wing or front so the defence is stretched",
+      "Trade all the pawns",
+      "Offer a draw"
+     ],
+     "answer": 1,
+     "explanation": "The principle of two weaknesses: a single weakness can often be defended, but opening a second front forces the defender to divide its forces."
+    }
+   ]
+  },
+  {
+   "id": "endgame-key-squares-opposition",
+   "title": "King and pawn endings: key squares and opposition",
+   "category": "Endgame",
+   "level": "600–1200",
+   "minutes": 10,
+   "icon": "♔",
+   "skills": [
+    "endgame",
+    "calculation"
+   ],
+   "summary": "The two ideas that decide almost every king-and-pawn ending: reaching a key square in front of the pawn, and using the opposition to force the enemy king back.",
+   "basedOn": "Endgame: king and pawn versus king, opposition, key squares, pawn endings",
+   "keyIdeas": [
+    {
+     "title": "Key squares",
+     "text": "For a pawn on its fourth rank or lower, the key squares are the three squares two ranks ahead on the pawn's file and adjacent files. If your king reaches one of them safely, the pawn queens. The squares move forward as the pawn advances."
+    },
+    {
+     "title": "The opposition",
+     "text": "When the two kings face each other with an odd number of squares between them, the player who is not to move has the opposition: if the opponent's king advances, you step in front of it and force it back. The attacker wants to gain the opposition in front of the pawn."
+    },
+    {
+     "title": "Rook-pawn exception",
+     "text": "Rook pawns (a- or h-pawns) are much harder to promote. If the defending king reaches the corner in front of the pawn, the attacking king has no room to manoeuvre it out and the game is usually drawn, even with the opposition."
+    },
+    {
+     "title": "The rule of the square",
+     "text": "If a passed pawn is unsupported, draw a square from the pawn to its promotion square. If the defending king can enter that square (and is not blocked by the pawn), it catches the pawn; if not, the pawn queens."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "White king e6, pawn e5; Black king e8; White to move. Which move uses the key squares and opposition to win?",
+     "options": [
+      "1.Kd6! — Black must give way and White's king reaches a key square",
+      "1.Kf6? — the king runs away from the pawn",
+      "1.Kd5? — retreating to the centre",
+      "1.Kf5? — attacking from the side"
+     ],
+     "answer": 0,
+     "explanation": "1.Kd6! puts the king on a path to the key squares and forces Black's king to give way (1...Kd8 or 1...Kf8), after which the pawn advances with the king's support."
+    },
+    {
+     "question": "Why is a rook pawn on the a- or h-file harder to promote than a central pawn?",
+     "options": [
+      "It can only move one square at a time",
+      "The defending king can often sit in the corner in front of it, where the attacking king has no room to force it out",
+      "It cannot be defended by a bishop",
+      "It is worth less than other pawns"
+     ],
+     "answer": 1,
+     "explanation": "The rook-pawn corner is the classic drawing exception: with the defending king in the corner in front of the pawn, the attacking king cannot force it away from the promotion square."
+    },
+    {
+     "question": "What does taking the opposition mean?",
+     "options": [
+      "Placing your king in front of the enemy pawn on the same file with no squares between",
+      "Facing the enemy king with an odd number of squares between you, so that the opponent must move first and give way",
+      "Trading queens",
+      "Advancing a pawn two squares"
+     ],
+     "answer": 1,
+     "explanation": "With the kings facing and an odd number of squares between them, the side who is not to move can mirror the opponent's king and force it back. The attacker usually wants to gain this opposition."
+    }
+   ]
+  },
+  {
+   "id": "endgame-lucena-philidor",
+   "title": "Rook endings: Lucena and Philidor",
+   "category": "Endgame",
+   "level": "1200–1600",
+   "minutes": 11,
+   "icon": "♖",
+   "skills": [
+    "endgame"
+   ],
+   "summary": "The two landmark rook-and-pawn positions every tournament player must know: Lucena shows how to win, Philidor shows how to draw.",
+   "basedOn": "Endgame: rook and pawn versus rook, Lucena and Philidor positions",
+   "keyIdeas": [
+    {
+     "title": "Rooks belong behind passed pawns",
+     "text": "In rook endings, place your rook behind a passed pawn — your own when attacking, the opponent's when defending — so it supports or attacks the pawn from a distance. An active rook that checks and cuts off the king is often worth a pawn."
+    },
+    {
+     "title": "Lucena position: building a bridge",
+     "text": "The Lucena position is the classic win in rook-and-pawn versus rook: the attacking king is in front of its pawn (usually on the promotion square) and the defender's king is cut off, while the defender's rook checks from the side. The winning method is to bring the rook to the fourth rank to build a bridge, blocking the side checks and forcing promotion."
+    },
+    {
+     "title": "Philidor position: the drawing method",
+     "text": "In the Philidor position the defending rook is active on the third rank (preventing the attacking king from advancing). When the pawn advances toward the seventh, the defending rook checks from behind; with the defending king in front of the pawn, the attacker cannot make progress without allowing the checks or losing the pawn."
+    },
+    {
+     "title": "Other key ideas",
+     "text": "Cutting off the enemy king, checking distance (the defender's rook needs enough distance from the attacking king to keep checking safely), the short-side defence, and the Vancura position are all built from the same principles. Know Lucena and Philidor by heart, then understand the ideas behind the rules."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "In the Lucena position, what is the winning method?",
+     "options": [
+      "Give up the pawn and play for a perpetual check",
+      "Build a bridge by placing the rook on the fourth rank to block the defender's side checks and force promotion",
+      "Put the rook in front of the pawn on the promotion square",
+      "Trade rooks immediately"
+     ],
+     "answer": 1,
+     "explanation": "The Lucena win works by shielding the attacking king from side checks: the rook goes to the fourth rank (the bridge), interposes on the checking file, and then the pawn queens."
+    },
+    {
+     "question": "In the Philidor position (rook and pawn vs rook), what is the defender's key setup?",
+     "options": [
+      "Rook passive in front of the pawn, king in the corner",
+      "Rook active on the third rank; once the pawn advances, check from behind",
+      "Give up the rook for the pawn immediately",
+      "Put the king on the back rank behind the pawn"
+     ],
+     "answer": 1,
+     "explanation": "The defending rook on the third rank stops the attacking king from advancing; when the pawn moves forward, the rook switches to checking from behind while the defending king blocks the pawn in front."
+    },
+    {
+     "question": "Why is an active rook often worth a pawn in rook endings?",
+     "options": [
+      "Because active rooks can capture kings",
+      "Because it creates checks and threats, cuts off the enemy king and prevents the opponent from making progress",
+      "Because the rules give extra points for active rooks",
+      "Because it can move like a queen"
+     ],
+     "answer": 1,
+     "explanation": "Rook endings are concrete: an active rook gives perpetual checks, attacks pawns and cuts off the king. Passivity, by contrast, can turn a drawn position into a loss."
+    }
+   ]
+  },
+  {
+   "id": "endgame-opposite-bishops",
+   "title": "Opposite-coloured bishops: the great drawing resource",
+   "category": "Endgame",
+   "level": "900–1600",
+   "minutes": 8,
+   "icon": "♗",
+   "skills": [
+    "endgame",
+    "middlegame"
+   ],
+   "summary": "Why extra pawns often do not win when the bishops run on opposite colours, and how both sides should play these endings.",
+   "basedOn": "Endgame: opposite-coloured bishops; middlegame: minor pieces",
+   "keyIdeas": [
+    {
+     "title": "Each bishop controls only its own colour",
+     "text": "In an opposite-coloured bishop ending, each side has one bishop and the bishops move on different colours. Neither bishop can challenge the other, and each controls squares the other bishop can never attack. This makes the ending famously drawish."
+    },
+    {
+     "title": "Defending: trade into opposite colours",
+     "text": "If you are a pawn or two down, trading into opposite-coloured bishops is often the best drawing chance. Set up a blockade on squares controlled by your bishop, keep your king active, and look for fortresses — especially with rook pawns or blocked pawns on one wing."
+    },
+    {
+     "title": "Attacking: create passed pawns on both wings",
+     "text": "The stronger side wins by creating passed pawns far apart on both wings (so the defending bishop cannot stop both), by advancing connected passed pawns with the king's support, or by catching the defending pieces uncoordinated before a fortress is set up."
+    },
+    {
+     "title": "Middlegame warning",
+     "text": "Opposite-coloured bishops are not only an endgame issue. In the middlegame they give both sides attacking chances on squares the opponent's bishop cannot control, which is why attacking players often avoid trading into them — and defenders often seek them."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Why are opposite-coloured bishop endings so drawish?",
+     "options": [
+      "Bishops cannot capture anything in these endings",
+      "Each bishop controls only its own colour complex and cannot challenge the other bishop",
+      "The fifty-move rule applies immediately",
+      "Pawns cannot move when bishops are on opposite colours"
+     ],
+     "answer": 1,
+     "explanation": "Because the bishops never interact, a defending bishop can often hold a blockade on its own colour while the attacker's bishop cannot challenge it; fortresses are common."
+    },
+    {
+     "question": "You are a pawn or two down. Which trade is most desirable?",
+     "options": [
+      "Trade into opposite-coloured bishops",
+      "Trade your last pawn",
+      "Trade your bishop for a knight",
+      "Avoid all trades and keep the position open"
+     ],
+     "answer": 0,
+     "explanation": "Opposite-coloured bishops are the classic drawing resource for the weaker side. Seek that ending whenever you are behind."
+    },
+    {
+     "question": "Which factor most helps the stronger side win opposite-coloured bishop endings?",
+     "options": [
+      "Keeping all pawns on one wing",
+      "Creating passed pawns on both wings far apart, so the defending bishop cannot stop both",
+      "Trading all remaining pawns",
+      "Putting the bishop in front of its own pawns"
+     ],
+     "answer": 1,
+     "explanation": "A single wing can often be blockaded. Passed pawns on both wings stretch the defending bishop and king until one side collapses; the attacker should also avoid allowing a blockade."
+    }
+   ]
+  },
+  {
+   "id": "opening-plans-four-courses",
+   "title": "The plans behind your four openings",
+   "category": "Openings",
+   "level": "600–900",
+   "minutes": 9,
+   "icon": "📖",
+   "skills": [
+    "openings",
+    "middlegame"
+   ],
+   "summary": "Why your repertoire is London + Queen's Gambit with White and Caro-Kann + Classical Sicilian with Black — and the typical plans for each.",
+   "basedOn": "Openings: London System, Queen's Gambit, Caro-Kann, Classical Sicilian dossiers",
+   "keyIdeas": [
+    {
+     "title": "White: London System",
+     "text": "Build the triangle c3/d4/e3 with the dark-squared bishop outside the pawn chain on f4. Develop Nbd2, Bd3, castle, and play for Ne5 and kingside play. The London gives you a repeatable setup and teaches universal development and attacking ideas."
+    },
+    {
+     "title": "White: Queen's Gambit",
+     "text": "Play d4 and c4 to challenge Black's d5-pawn. In the Exchange QGD you get the Carlsbad structure and the minority attack; in the Orthodox you develop smoothly with Bg5, e3, Nf3, Rc1 and Bd3, then aim for e4/Ne5; against the QGA you recover the c4-pawn and use e4."
+    },
+    {
+     "title": "Black: Caro-Kann",
+     "text": "Answer 1.e4 with ...c6 and 2.d4 with ...d5. Develop the light-squared bishop to f5 before ...e6; after the central exchanges trade on d3 if White offers, castle, and free your game with ...c5 or ...Qc7/...Rfe8. It is solid, easy to repeat and rarely loses by force."
+    },
+    {
+     "title": "Black: Classical Sicilian",
+     "text": "Answer 1.e4 with ...c5, and against the Open Sicilian develop ...d6, ...cxd4, ...Nf6 and ...Nc6. Then play ...e5 against 6.Be2/6.Be3 to gain space and kick the d4-knight, or ...e6/...Be7/...O-O against 6.Bg5/6.Bc4. Against anti-Sicilians, develop naturally and strike back with ...d5 or ...d6 as in the course lines."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "In the Classical Caro-Kann, why does Black play ...Bf5 before ...e6?",
+     "options": [
+      "To attack White's queen on d1",
+      "To develop the light-squared bishop outside the pawn chain before ...e6 would shut it in",
+      "To sacrifice the bishop for a knight",
+      "To prevent White from moving the d-pawn"
+     ],
+     "answer": 1,
+     "explanation": "The light-squared bishop is Black's problem piece in many 1.e4 e6 lines. Playing ...Bf5 first develops it actively outside the pawn chain; ...e6 follows later."
+    },
+    {
+     "question": "What is White's typical London System piece setup?",
+     "options": [
+      "Bb2, g3, Bg2, Nf3, d3",
+      "Bf4, e3, c3, Nbd2, Bd3, O-O, with Ne5 to follow",
+      "e4, f4, Nf3, Bc4, d3",
+      "Bg5, Qd2, O-O-O, f4"
+     ],
+     "answer": 1,
+     "explanation": "The London setup is Bf4 before e3, then e3, c3, Nbd2, Bd3 and O-O, with a typical plan of Ne5, h3, Re1 and Qc2 or f4."
+    },
+    {
+     "question": "In the Classical Sicilian after 6.Be2, what is the main point of ...e5?",
+     "options": [
+      "It attacks White's queen on d1",
+      "It gains central space and kicks the d4-knight with tempo",
+      "It sacrifices a pawn to open the f-file",
+      "It prevents White from castling kingside"
+     ],
+     "answer": 1,
+     "explanation": "After 6.Be2 e5, Black hits the centre and attacks the d4-knight, forcing it to retreat to b3 or another square. This is the classical way to gain space and equalise."
+    }
+   ]
+  },
+  {
+   "id": "endgame-conversion-stalemate",
+   "title": "Converting a winning position without stalemate",
+   "category": "Endgame",
+   "level": "900–1200",
+   "minutes": 8,
+   "icon": "👑",
+   "skills": [
+    "endgame",
+    "blunder"
+   ],
+   "summary": "How to turn a material advantage into a win: simplify safely, activate the king, create a passed pawn — and never stalemate.",
+   "basedOn": "Endgame: overview, basic checkmates, fortresses; middlegame: blunder prevention",
+   "keyIdeas": [
+    {
+     "title": "Simplify, but not blindly",
+     "text": "When you are ahead in material, trading pieces usually helps because the opponent has fewer resources for counterplay. But check each trade: do not trade into a fortress, do not give up your last pawn needlessly, and make sure the resulting ending is actually winning."
+    },
+    {
+     "title": "Activate your king and create a passed pawn",
+     "text": "In the endgame the king is a strong piece. Bring it toward the action, create a passed pawn on the wing where you have a majority, and use the passer to deflect the defending king. Rooks belong behind passed pawns."
+    },
+    {
+     "title": "Beware stalemate",
+     "text": "When the opponent has only a king left (or a king and a few blocked pieces), every move that takes away the last escape square without giving check is stalemate — an immediate draw. Before sealing the net, always check that the opponent will still have a legal move unless you are mating."
+    },
+    {
+     "title": "Know drawing resources when you are behind",
+     "text": "If you are losing, look for stalemate, perpetual check, a fortress, opposite-coloured bishops, or a pawn that can queen. A single active resource can save a game that looks hopeless; do not resign before checking for them."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "You are a queen up against a lone king. Which mistake can throw away the win?",
+     "options": [
+      "Bringing your king closer",
+      "Stalemating the lone king by taking away its last legal move without check",
+      "Giving checks from a distance",
+      "Trading queens when possible"
+     ],
+     "answer": 1,
+     "explanation": "Stalemate is an immediate draw. With a queen up, always leave the defending king a legal move unless your move delivers checkmate."
+    },
+    {
+     "question": "When ahead in material, what is generally the safest strategy?",
+     "options": [
+      "Make random sacrifices to keep the game exciting",
+      "Trade pieces safely (while avoiding fortresses and stalemate) to simplify, activate your king and create a passed pawn",
+      "Trade all your pawns",
+      "Avoid moving your king forever"
+     ],
+     "answer": 1,
+     "explanation": "Simplification reduces the opponent's counterplay. Activate the king, create a passed pawn, and watch for stalemate and fortress tricks; do not trade into a drawn ending."
+    },
+    {
+     "question": "You are losing badly. Which resource is worth looking for?",
+     "options": [
+      "Stalemate, perpetual check, a fortress, opposite-coloured bishops or a dangerous passed pawn",
+      "Trading your last pawn",
+      "Resigning immediately",
+      "Moving your king into the centre of the board"
+     ],
+     "answer": 0,
+     "explanation": "Even hopeless-looking positions can contain drawing or swindling resources. Check for stalemate, perpetual check, fortresses, opposite-coloured bishops and advanced passed pawns before giving up."
+    }
+   ]
+  }
+ ],
+ "diagnostic": [
+  {
+   "id": "diag-openings-1",
+   "skill": "openings",
+   "question": "Caro-Kann: after 1.e4 c6 2.d4 d5, why is ...Bf5 the key idea?",
+   "options": [
+    "It attacks White's queen on d1",
+    "It develops the light-squared bishop outside the pawn chain before ...e6 would block it in",
+    "It sacrifices a pawn for quick development",
+    "It prevents White from castling"
+   ],
+   "answer": 1,
+   "explanation": "The Caro-Kann's main trump is developing the light-squared bishop actively with ...Bf5 before ...e6. That avoids the 'bad bishop' problem Black often gets in the French Defence."
+  },
+  {
+   "id": "diag-openings-2",
+   "skill": "openings",
+   "question": "London System: where does the dark-squared bishop usually go before White plays e3?",
+   "options": [
+    "g5",
+    "f4",
+    "b2",
+    "e3"
+   ],
+   "answer": 1,
+   "explanation": "The London bishop goes to f4 first, outside the pawn chain. If White plays e3 first, the bishop is shut behind the pawn and becomes passive."
+  },
+  {
+   "id": "diag-tactics-1",
+   "skill": "tactics",
+   "question": "A knight forks your king and queen. What is the key lesson?",
+   "options": [
+    "You can save both pieces with an in-between move",
+    "Because you must answer the check first, the queen is lost next move",
+    "The knight can be captured by any piece",
+    "Forks only work against the king"
+   ],
+   "answer": 1,
+   "explanation": "A fork with check is decisive because the check must be answered immediately; the forking piece then captures the queen. Keeping your king and queen apart helps prevent this."
+  },
+  {
+   "id": "diag-tactics-2",
+   "skill": "tactics",
+   "question": "What is an absolute pin?",
+   "options": [
+    "A pinned piece cannot legally move because its king stands behind it",
+    "A piece pinned to a rook that can still move",
+    "A pawn attacking two pieces",
+    "A checkmate on the back rank"
+   ],
+   "answer": 0,
+   "explanation": "In an absolute pin the king is behind the pinned piece, so the pinned piece is frozen by the rules of chess. A relative pin (queen or rook behind) still allows the piece to move, at a cost."
+  },
+  {
+   "id": "diag-calculation-1",
+   "skill": "calculation",
+   "question": "Which moves should you examine first when looking for tactics?",
+   "options": [
+    "Quiet pawn moves on the wing",
+    "Checks, captures and threats",
+    "Rook lifts",
+    "Moves that develop a knight to the rim"
+   ],
+   "answer": 1,
+   "explanation": "Forcing moves — checks, captures and threats — narrow the opponent's replies and usually reveal tactical opportunities first."
+  },
+  {
+   "id": "diag-middlegame-1",
+   "skill": "middlegame",
+   "question": "Your opponent has a bad bishop blocked by their own pawns. What is a good plan?",
+   "options": [
+    "Trade your good bishop for it immediately",
+    "Keep pawns on squares of its colour so it stays passive, and trade or neutralise it when favourable",
+    "Open the position for both bishops",
+    "Push all your pawns to the opposite wing"
+   ],
+   "answer": 1,
+   "explanation": "A bad bishop is blocked by pawns on the same colour. Keep those pawns fixed to restrict it, and look to exchange it or dominate the squares it cannot defend; do not voluntarily give up your good bishop for it."
+  },
+  {
+   "id": "diag-middlegame-2",
+   "skill": "middlegame",
+   "question": "You own an isolated queen's pawn in the middlegame. Which plan fits best?",
+   "options": [
+    "Trade every piece quickly and head for an endgame",
+    "Use your active pieces, space and attacking chances before the endgame; avoid unnecessary piece trades",
+    "Push the pawn immediately to the eighth rank",
+    "Give the pawn away for nothing"
+   ],
+   "answer": 1,
+   "explanation": "The IQP gives dynamic compensation: space, open lines and active pieces. Trading pieces helps the defender reach an endgame where the isolated pawn is a weakness. The owner should play actively and seek an attack or central breakthrough first."
+  },
+  {
+   "id": "diag-endgame-1",
+   "skill": "endgame",
+   "question": "White king e6, pawn e5; Black king e8; White to move. What is the winning idea?",
+   "options": [
+    "1.Kd6!, taking the key squares/opposition so Black's king must give way and the pawn queens",
+    "Push the pawn immediately without moving the king",
+    "Offer a draw because the pawn is on the e-file",
+    "Move the king away from the pawn and rely on the rule of the square"
+   ],
+   "answer": 0,
+   "explanation": "1.Kd6! forces Black's king to give way (1...Kd8 or 1...Kf8), after which White's king reaches the key squares and the pawn promotes. The king leads the pawn; the pawn cannot advance while the king stands in front of it."
+  },
+  {
+   "id": "diag-endgame-2",
+   "skill": "endgame",
+   "question": "In rook and pawn versus rook, what is the Lucena position known for?",
+   "options": [
+    "A drawing method with the rook on the third rank",
+    "A winning method: building a bridge with the rook on the fourth rank to block checks and promote",
+    "A stalemate trick with a rook pawn",
+    "A forced draw when the king is cut off"
+   ],
+   "answer": 1,
+   "explanation": "Lucena is the classic win when the attacking king is in front of its pawn and the defending king is cut off. The attacker brings the rook to the fourth rank, builds a bridge against side checks, and promotes. The drawing method with the rook on the third rank is the Philidor position."
+  },
+  {
+   "id": "diag-blunder-1",
+   "skill": "blunder",
+   "question": "You are winning by a queen. Your opponent offers a piece to complicate. What is the best practical approach?",
+   "options": [
+    "Take it instantly without checking",
+    "Check for traps, simplify safely, keep your king safe and avoid unnecessary risks",
+    "Sacrifice your queen to end the game faster",
+    "Start moving pawns away from your king randomly"
+   ],
+   "answer": 1,
+   "explanation": "When far ahead, the main risk is a self-inflicted tactical or stalemate disaster. Check the opponent's threats, simplify when safe, keep your king protected, and do not chase extra material at the cost of counterplay."
+  }
+ ]
+}
